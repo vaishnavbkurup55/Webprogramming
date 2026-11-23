@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Registration Form</title>
+</head>
+<body>
+
+    <h2>Register Form</h2>
+    
+    <form>
+        
+        <label>Name:</label>
+        <input type="text" placeholder="Enter your name" required><br><br>
+
+        
+        <label>Email:</label>
+        <input type="email" placeholder="Enter your email" required><br><br>
+
+        
+        
+	<label for="password">Password:</label>
+	<input type="password" id="password" required><br><br>
+
+	<label for="confirm-password">Confirm Password:</label>
+	<input type="password" id="confirm-password" required oninput="this.setCustomValidity(this.value !== document.getElementById('password').value ? 'Passwords do not match' : '')"><br><br>
+
+        
+	<label>Phone Number:</label>
+	<input type="tel" placeholder="10 digits only" minlength="10" maxlength="10" required><br><br>
+        
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female<br><br>
+
+       
+        <label>City:</label>
+        <select>
+            <option>Select City</option>
+            <option>kayankulam</option>
+            <option>chengannur</option>
+            <option>mavelikara</option>
+        </select><br><br>
+
+        
+        <input type="submit" value="Register Now">
+    </form>
+
+</body>
+</html>
+

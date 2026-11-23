@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Biodata - Vaishnav B Kurup</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            background-color: #f4f4f4;
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+        h2 {
+            color: #0056b3;
+            border-bottom: 2px solid #0056b3;
+            padding-bottom: 5px;
+        }
+        p, ul {
+            background-color: #ffffff;
+            padding: 15px;
+            border: 1px solid #ccc;
+            line-height: 1.6;
+        }
+        ul {
+            padding-left: 35px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>VAISHNAV B KURUP</h1>
+
+    <h2>Personal Details</h2>
+    <p>
+        <b>Date of Birth:</b> 15th August 2004<br>
+        <b>Gender:</b> Male<br>
+        <b>Nationality:</b> Indian<br>
+        <b>Languages Known:</b> English, Hindi, Malayalam
+    </p>
+
+    <h2>Educational Details</h2>
+    <p>
+        <b>Master of Computer Applications (MCA):</b> College of Engineering Chengannur (2026 - Present)<br>
+        <b>Bachelor of Computer Application (BCA):</b> Kerala University (2022 - 2025) - 85%<br>
+        <b>Higher Secondary (12th):</b> State Board (2021) - 90%
+    </p>
+
+    <h2>Hobbies</h2>
+    <ul>
+        <li>Coding &amp; Web Development</li>
+        <li>Reading Books</li>
+        <li>Playing Chess</li>
+        <li>Traveling</li>
+    </ul>
+
+    <h2>Contact Details</h2>
+    <p>
+        <b>Mobile Number:</b> +91 98765 43210<br>
+        <b>Email Address:</b> vaishnav@gmail.com<br>
+        <b>Address:</b> Karuvelil, Kattanam, Kerala - 690503
+    </p>
+
+</body>
+</html>
+
