@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+
+<html> <head> <title>Form Validation</title>
+
+<style>
+    body {
+        font-family: Arial;
+        background-color: lightblue;
+        text-align: center;
+    }
+
+    form {
+        background-color: white;
+        width: 300px;
+        margin: 50px auto;
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    input {
+        width: 90%;
+        padding: 10px;
+        margin: 10px;
+        box-sizing: border-box;
+    }
+
+    button {
+        background-color: green;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        cursor: pointer;
+    }
+
+    #message {
+        color: red;
+    }
+</style>
+
+
+</head>
+
+<body>
+
+<form onsubmit="return validateForm()">
+
+    <h2>Registration Form</h2>
+
+    <input type="text" id="name" placeholder="Enter Name">
+
+    <input type="text" id="email" placeholder="Enter Email">
+
+    <input type="password" id="password" placeholder="Enter Password">
+
+    <input type="password" id="confirm" placeholder="Confirm Password">
+
+    <p id="message"></p>
+
+    <button type="submit">Register</button>
+
+</form>
+
+<script>
+
+    function validateForm() {
+
+        let name = document.getElementById("name").value;
+        let email = document.getElementById("email").value;
+        let password = document.getElementById("password").value;
+        let confirm = document.getElementById("confirm").value;
+
+        let message = document.getElementById("message");
+
+        if (name == "") {
+            message.innerHTML = "Please enter your name";
+            return false;
+        }
+
+        if (email == "") {
+            message.innerHTML = "Please enter your email";
+            return false;
+        }
+
+        let emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+
+        if (!email.match(emailPattern)) {
+            message.innerHTML = "Enter a valid email";
+            return false;
+        }
+
+        if (password == "") {
+            message.innerHTML = "Please enter password";
+            return false;
+        }
+
+        if (password.length < 6) {
+            message.innerHTML = "Password must contain at least 6 characters";
+            return false;
+        }
+
+        if (confirm == "") {
+            message.innerHTML = "Please confirm your password";
+            return false;
+        }
+
+        if (password != confirm) {
+            message.innerHTML = "Passwords do not match";
+            return false;
+        }
+
+        alert("Registration Successful!");
+
+        return false;
+    }
+
+</script>
+
+
+</body> </html>
