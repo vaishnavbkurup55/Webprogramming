@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+
+<html> <head> <title>Online Examination</title>
+
+<style>
+    body {
+        font-family: Arial;
+        background: lightblue;
+        text-align: center;
+    }
+
+    .exam {
+        background: white;
+        width: 350px;
+        margin: 30px auto;
+        padding: 20px;
+        border-radius: 10px;
+        text-align: left;
+    }
+
+    h2 {
+        color: green;
+        text-align: center;
+    }
+
+    button {
+        background: green;
+        color: white;
+        padding: 10px;
+        border: none;
+        cursor: pointer;
+    }
+</style>
+
+
+</head>
+
+<body>
+
+<div class="exam">
+
+<h2>Online Examination</h2>
+
+<form id="examForm">
+
+    <p>1. What is HTML?</p>
+    <input type="radio" name="q1" value="a"> Programming Language<br>
+    <input type="radio" name="q1" value="b"> Markup Language<br>
+    <input type="radio" name="q1" value="c"> Database<br>
+
+    <p>2. Which tag creates a paragraph?</p>
+    <input type="radio" name="q2" value="a"> &lt;h1&gt;<br>
+    <input type="radio" name="q2" value="b"> &lt;p&gt;<br>
+    <input type="radio" name="q2" value="c"> &lt;br&gt;<br>
+
+    <p>3. Which language is used for styling?</p>
+    <input type="radio" name="q3" value="a"> HTML<br>
+    <input type="radio" name="q3" value="b"> CSS<br>
+    <input type="radio" name="q3" value="c"> PHP<br>
+
+    <p>4. Which language is used for web scripting?</p>
+    <input type="radio" name="q4" value="a"> JavaScript<br>
+    <input type="radio" name="q4" value="b"> HTML<br>
+    <input type="radio" name="q4" value="c"> CSS<br>
+
+    <p>5. Which tag creates a link?</p>
+    <input type="radio" name="q5" value="a"> &lt;img&gt;<br>
+    <input type="radio" name="q5" value="b"> &lt;a&gt;<br>
+    <input type="radio" name="q5" value="c"> &lt;table&gt;<br><br>
+
+    <button type="button" onclick="checkResult()">Submit Exam</button>
+
+</form>
+
+<h3 id="result"></h3>
+
+
+</div>
+
+<script> function checkResult() { let answers = ["b", "b", "b", "a", "b"]; let score = 0; for (let i = 1; i <= 5; i++) { let selected = document.querySelector( 'input[name="q' + i + '"]:checked' ); if (selected && selected.value == answers[i-1]) { score++; } } document.getElementById("result").innerHTML = "Exam Completed!<br>Your Score: " + score + " / 5"; } </script>
+
+</body> </html>
